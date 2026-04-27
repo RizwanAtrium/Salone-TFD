@@ -1,0 +1,123 @@
+ ⚠ You are using a non-standard "NODE_ENV" value in your environment. This creates inconsistencies in the project and is strongly advised against. Read more: https://nextjs.org/docs/messages/non-standard-node-env
+(node:16716) Warning: Setting the NODE_TLS_REJECT_UNAUTHORIZED environment variable to '0' makes TLS connections and HTTPS requests insecure by disabling certificate verification.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ⚠ You are using a non-standard "NODE_ENV" value in your environment. This creates inconsistencies in the project and is strongly advised against. Read more: https://nextjs.org/docs/messages/non-standard-node-env
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ Fast Refresh had to perform a full reload when works\\Salon TFD\\app\\globals.css","ids":[]}, works\\Salon TFD\\components\\CustomCursor.tsx","ids":["CustomCursor"]}, works\\Salon TFD\\components\\EntryGate.tsx","ids":["EntryGate"]}, works\\Salon TFD\\components\\Navbar.tsx","ids":["Navbar"]}, works\\Salon TFD\\components\\PageTransition.tsx","ids":["PageTransition"]}, works\\Salon TFD\\components\\ScrollRevealProvider.tsx","ids":["ScrollRevealProvider"]}, works\\Salon TFD\\node_modules\\lucide-react\\dist\\esm\\Icon.mjs","ids":["default"]}, works\\Salon TFD\\node_modules\\next\\dist\\client\\link.js","ids":["*"]}, works\\Salon TFD\\node_modules\\next\\dist\\client\\script.js","ids":["*"]}, works\\Salon TFD\\node_modules\\next\\font\\google\\target.css?{\"path\":\"app\\\\layout.tsx\",\"import\":\"Cormorant_Garamond\",\"arguments\":[{\"subsets\":[\"latin\"],\"weight\":[\"300\",\"400\",\"600\",\"700\"],\"style\":[\"normal\",\"italic\"],\"display\":\"swap\",\"variable\":\"--font-heading\"}],\"variableName\":\"heading\"}","ids":[]}, works\\Salon TFD\\node_modules\\next\\font\\google\\target.css?{\"path\":\"app\\\\layout.tsx\",\"import\":\"Lato\",\"arguments\":[{\"subsets\":[\"latin\"],\"weight\":[\"300\",\"400\",\"700\"],\"display\":\"swap\",\"variable\":\"--font-body\"}],\"variableName\":\"body\"}","ids":[]} changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⨯ Error: Cannot find module './948.js'
+Require stack:
+- C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js
+- C:\Users\DELL\Desktop\works\Salon TFD\.next\server\app\booking\page.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\require.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\load-components.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\build\utils.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\dev\hot-middleware.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\lib\router-server.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\lib\start-server.js
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1421:15)
+    at C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22)
+    at Module._load (node:internal/modules/cjs/loader:1227:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1504:12)
+    at mod.require (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at __webpack_require__.f.require (C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js:203:28)
+    at C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js:162:22)
+    at C:\Users\DELL\Desktop\works\Salon TFD\.next\server\app\services\page.js:5:15364
+    at Object.<anonymous> (C:\Users\DELL\Desktop\works\Salon TFD\.next\server\app\services\page.js:5:15417)
+    at Module._compile (node:internal/modules/cjs/loader:1761:14)
+    at Object..js (node:internal/modules/cjs/loader:1893:10)
+    at Module.load (node:internal/modules/cjs/loader:1481:32)
+    at Module._load (node:internal/modules/cjs/loader:1300:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1504:12)
+    at mod.require (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at requirePage (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\require.js:109:84)
+    at C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\load-components.js:103:26)
+    at async DevServer.findPageComponentsImpl (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\next-server.js:714:36)
+    at async DevServer.findPageComponents (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\dev\next-dev-server.js:577:20)
+    at async DevServer.renderPageComponent (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\base-server.js:1910:24)
+    at async DevServer.renderToResponseImpl (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\base-server.js:818:17)
+    at async C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\lib\router-server.js:359:24)
+    at async requestHandlerImpl (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\lib\router-server.js:383:13)
+    at async Server.requestListener (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\lib\start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\.next\\server\\webpack-runtime.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\.next\\server\\app\\booking\\page.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\server\\require.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\server\\load-components.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\build\\utils.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ],
+  page: '/services'
+}
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat 'C:\Users\DELL\Desktop\works\Salon TFD\.next\server\vendor-chunks\aria-hidden.js'
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/aria-hidden' in C:\Users\DELL\Desktop\works\Salon TFD\.next\server for build dependencies doesn't lead to expected result 'C:\Users\DELL\Desktop\works\Salon TFD\.next\server\vendor-chunks\aria-hidden.js', but to 'Error: Can't resolve './vendor-chunks/aria-hidden' in 'C:\Users\DELL\Desktop\works\Salon TFD\.next\server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/aria-hidden (expected C:\Users\DELL\Desktop\works\Salon TFD\.next\server\vendor-chunks\aria-hidden.js)
+<w>  at file dependencies C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js
+<w>  at file C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js
+<w>  at file dependencies C:\Users\DELL\Desktop\works\Salon TFD\.next\server\app\_not-found\page.js
+<w>  at file C:\Users\DELL\Desktop\works\Salon TFD\.next\server\app\_not-found\page.js
+<w>  at file dependencies C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\require.js
+<w>  at file C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\require.js
+<w>  at file dependencies C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\load-components.js
+<w>  at file C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\load-components.js
+<w>  at file dependencies C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\build\utils.js
+<w>  at file C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\build\utils.js
+<w>  at file dependencies C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w>  at file C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w>  at resolve commonjs C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/get-nonce' in C:\Users\DELL\Desktop\works\Salon TFD\.next\server for build dependencies doesn't lead to expected result 'C:\Users\DELL\Desktop\works\Salon TFD\.next\server\vendor-chunks\get-nonce.js', but to 'Error: Can't resolve './vendor-chunks/get-nonce' in 'C:\Users\DELL\Desktop\works\Salon TFD\.next\server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/get-nonce (expected C:\Users\DELL\Desktop\works\Salon TFD\.next\server\vendor-chunks\get-nonce.js)
+<w>  at file dependencies C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js
+<w>  at file C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js
+<w>  at file dependencies C:\Users\DELL\Desktop\works\Salon TFD\.next\server\app\_not-found\page.js
+<w>  at file C:\Users\DELL\Desktop\works\Salon TFD\.next\server\app\_not-found\page.js
+<w>  at file dependencies C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\require.js
+<w>  at file C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\require.js
+<w>  at file dependencies C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\load-components.js
+<w>  at file C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\load-components.js
+<w>  at file dependencies C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\build\utils.js
+<w>  at file C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\build\utils.js
+<w>  at file dependencies C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w>  at file C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w>  at resolve commonjs C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/tslib' in C:\Users\DELL\Desktop\works\Salon TFD\.next\server for build dependencies doesn't lead to expected result 'C:\Users\DELL\Desktop\works\Salon TFD\.next\server\vendor-chunks\tslib.js', but to 'Error: Can't resolve './vendor-chunks/tslib' in 'C:\Users\DELL\Desktop\works\Salon TFD\.next\server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/tslib (expected C:\Users\DELL\Desktop\works\Salon TFD\.next\server\vendor-chunks\tslib.js)
+<w>  at file dependencies C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js
+<w>  at file C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js
+<w>  at file dependencies C:\Users\DELL\Desktop\works\Salon TFD\.next\server\app\_not-found\page.js
+<w>  at file C:\Users\DELL\Desktop\works\Salon TFD\.next\server\app\_not-found\page.js
+<w>  at file dependencies C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\require.js
+<w>  at file C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\require.js
+<w>  at file dependencies C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\load-components.js
+<w>  at file C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\load-components.js
+<w>  at file dependencies C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\build\utils.js
+<w>  at file C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\build\utils.js
+<w>  at file dependencies C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w>  at file C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w>  at resolve commonjs C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js

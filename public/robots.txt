@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://lumiere-beauty.com
+
+# Sitemaps
+Sitemap: https://lumiere-beauty.com/sitemap.xml

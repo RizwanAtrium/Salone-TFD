@@ -1,0 +1,251 @@
+ ⚠ You are using a non-standard "NODE_ENV" value in your environment. This creates inconsistencies in the project and is strongly advised against. Read more: https://nextjs.org/docs/messages/non-standard-node-env
+(node:11764) Warning: Setting the NODE_TLS_REJECT_UNAUTHORIZED environment variable to '0' makes TLS connections and HTTPS requests insecure by disabling certificate verification.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ⚠ You are using a non-standard "NODE_ENV" value in your environment. This creates inconsistencies in the project and is strongly advised against. Read more: https://nextjs.org/docs/messages/non-standard-node-env
+The user aborted a request.
+
+Retrying 1/3...
+ ⨯ TypeError: e[o] is not a function
+    at Object.t [as require] (C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js:1:127)
+    at JSON.parse (<anonymous>)
+digest: "2356540766"
+TypeError: e[o] is not a function
+    at Object.t [as require] (C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js:1:127)
+    at require (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:17:18811)
+    at A (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:94398)
+    at C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:96726
+    at B._fromJSON (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:97164)
+    at JSON.parse (<anonymous>)
+    at I (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:94119)
+    at t (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:100640)
+ ⨯ TypeError: e[o] is not a function
+    at Object.t [as require] (C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js:1:127)
+    at require (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:17:18811)
+    at A (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:94398)
+    at C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:96726
+    at B._fromJSON (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:97164)
+    at JSON.parse (<anonymous>)
+    at I (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:94119)
+    at t (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:100640)
+ ⨯ TypeError: e[o] is not a function
+    at Object.t [as require] (C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js:1:127)
+    at JSON.parse (<anonymous>)
+digest: "2356540766"
+TypeError: e[o] is not a function
+    at Object.t [as require] (C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js:1:127)
+    at require (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:17:18811)
+    at A (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:94398)
+    at C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:96726
+    at B._fromJSON (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:97164)
+    at JSON.parse (<anonymous>)
+    at I (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:94119)
+    at t (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:100640)
+ ⨯ TypeError: e[o] is not a function
+    at Object.t [as require] (C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js:1:127)
+    at require (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:17:18811)
+    at A (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:94398)
+    at C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:96726
+    at B._fromJSON (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:97164)
+    at JSON.parse (<anonymous>)
+    at I (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:94119)
+    at t (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\compiled\next-server\app-page.runtime.prod.js:12:100640) {
+  page: '/'
+}
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⨯ Error: Cannot find module './948.js'
+Require stack:
+- C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js
+- C:\Users\DELL\Desktop\works\Salon TFD\.next\server\app\team\page.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\require.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\load-components.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\build\utils.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\dev\hot-middleware.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\lib\router-server.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\lib\start-server.js
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1421:15)
+    at C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22)
+    at Module._load (node:internal/modules/cjs/loader:1227:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1504:12)
+    at mod.require (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at __webpack_require__.f.require (C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js:203:28)
+    at C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js:162:22)
+    at C:\Users\DELL\Desktop\works\Salon TFD\.next\server\app\_not-found\page.js:1:2753
+    at Object.<anonymous> (C:\Users\DELL\Desktop\works\Salon TFD\.next\server\app\_not-found\page.js:1:2801)
+    at Module._compile (node:internal/modules/cjs/loader:1761:14)
+    at Object..js (node:internal/modules/cjs/loader:1893:10)
+    at Module.load (node:internal/modules/cjs/loader:1481:32)
+    at Module._load (node:internal/modules/cjs/loader:1300:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1504:12)
+    at mod.require (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at requirePage (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\require.js:109:84)
+    at C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\load-components.js:103:26)
+    at async DevServer.findPageComponentsImpl (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\next-server.js:714:36)
+    at async DevServer.findPageComponents (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\dev\next-dev-server.js:577:20)
+    at async DevServer.renderErrorToResponseImpl (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\base-server.js:2090:30)
+    at async pipe.req.req (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\base-server.js:2056:30)
+    at async DevServer.pipeImpl (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\base-server.js:922:25)
+    at async C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\lib\router-server.js:374:24)
+    at async requestHandlerImpl (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\lib\router-server.js:383:13)
+    at async Server.requestListener (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\lib\start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\.next\\server\\webpack-runtime.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\.next\\server\\app\\team\\page.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\server\\require.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\server\\load-components.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\build\\utils.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ]
+}
+ ⨯ Error: Cannot find module './948.js'
+Require stack:
+- C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js
+- C:\Users\DELL\Desktop\works\Salon TFD\.next\server\app\booking\page.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\require.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\load-components.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\build\utils.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\dev\hot-middleware.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\lib\router-server.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\lib\start-server.js
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1421:15)
+    at C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22)
+    at Module._load (node:internal/modules/cjs/loader:1227:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1504:12)
+    at mod.require (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at __webpack_require__.f.require (C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js:203:28)
+    at C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js:162:22)
+    at C:\Users\DELL\Desktop\works\Salon TFD\.next\server\app\booking\page.js:1:63405
+    at Object.<anonymous> (C:\Users\DELL\Desktop\works\Salon TFD\.next\server\app\booking\page.js:1:63454)
+    at Module._compile (node:internal/modules/cjs/loader:1761:14)
+    at Object..js (node:internal/modules/cjs/loader:1893:10)
+    at Module.load (node:internal/modules/cjs/loader:1481:32)
+    at Module._load (node:internal/modules/cjs/loader:1300:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1504:12)
+    at mod.require (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at requirePage (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\require.js:109:84)
+    at C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\load-components.js:103:26)
+    at async DevServer.findPageComponentsImpl (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\next-server.js:714:36)
+    at async DevServer.findPageComponents (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\dev\next-dev-server.js:577:20)
+    at async DevServer.renderPageComponent (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\base-server.js:1910:24)
+    at async DevServer.renderToResponseImpl (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\base-server.js:818:17)
+    at async C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\lib\router-server.js:359:24)
+    at async requestHandlerImpl (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\lib\router-server.js:383:13)
+    at async Server.requestListener (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\lib\start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\.next\\server\\webpack-runtime.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\.next\\server\\app\\booking\\page.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\server\\require.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\server\\load-components.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\build\\utils.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ],
+  page: '/booking'
+}
+ ⨯ Error: Cannot find module './682.js'
+Require stack:
+- C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js
+- C:\Users\DELL\Desktop\works\Salon TFD\.next\server\app\booking\page.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\require.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\load-components.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\build\utils.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\dev\hot-middleware.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\lib\router-server.js
+- C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\lib\start-server.js
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1421:15)
+    at C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22)
+    at Module._load (node:internal/modules/cjs/loader:1227:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1504:12)
+    at mod.require (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at __webpack_require__.f.require (C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js:203:28)
+    at C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (C:\Users\DELL\Desktop\works\Salon TFD\.next\server\webpack-runtime.js:162:22)
+    at C:\Users\DELL\Desktop\works\Salon TFD\.next\server\pages\_document.js:1:335
+    at Object.<anonymous> (C:\Users\DELL\Desktop\works\Salon TFD\.next\server\pages\_document.js:1:376)
+    at Module._compile (node:internal/modules/cjs/loader:1761:14)
+    at Object..js (node:internal/modules/cjs/loader:1893:10)
+    at Module.load (node:internal/modules/cjs/loader:1481:32)
+    at Module._load (node:internal/modules/cjs/loader:1300:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1504:12)
+    at mod.require (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at requirePage (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\require.js:109:84)
+    at C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\load-components.js:72:65
+    at async Promise.all (index 0)
+    at async loadComponentsImpl (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\load-components.js:71:33)
+    at async DevServer.findPageComponentsImpl (C:\Users\DELL\Desktop\works\Salon TFD\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\.next\\server\\webpack-runtime.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\.next\\server\\app\\booking\\page.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\server\\require.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\server\\load-components.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\build\\utils.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'C:\\Users\\DELL\\Desktop\\works\\Salon TFD\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ]
+}

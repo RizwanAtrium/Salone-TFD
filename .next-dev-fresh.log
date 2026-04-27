@@ -1,0 +1,57 @@
+
+> lumiere-luxury-salon@1.0.0 dev
+> next dev --port 3000
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+
+ ✓ Starting...
+ ✓ Ready in 5s
+ ○ Compiling / ...
+ ✓ Compiled / in 38.5s (1493 modules)
+ ○ Compiling /_error ...
+ GET / 500 in 45764ms
+ ✓ Compiled /_error in 7.2s (1702 modules)
+ GET /_next/static/webpack/3ce90eb78d90311f.webpack.hot-update.json 500 in 48432ms
+ GET / 200 in 1765ms
+ GET / 200 in 411ms
+ GET / 200 in 77ms
+ GET / 200 in 460ms
+ ✓ Compiled in 1683ms (1699 modules)
+ GET / 200 in 578ms
+ GET / 200 in 379ms
+ ○ Compiling /services ...
+ ✓ Compiled /services in 5.4s (1849 modules)
+ ○ Compiling /booking ...
+ ✓ Compiled /booking in 11.2s (3502 modules)
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 1506ms (3505 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 2116ms
+ GET /_next/static/chunks/app/LayoutGroupContext.mjs.map 404 in 201ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 75ms
+ GET /_next/static/chunks/app/LayoutGroupContext.mjs.map 404 in 44ms
+ ○ Compiling /team ...
+ ✓ Compiled /team in 2.4s (3532 modules)
+ ○ Compiling /gift-cards ...
+ ✓ Compiled /gift-cards in 1604ms (3529 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 1074ms
+ GET /_next/static/chunks/app/LayoutGroupContext.mjs.map 404 in 183ms
+ ✓ Compiled in 3.4s (3528 modules)
+ GET / 404 in 28ms
+ GET / 404 in 22ms
+ GET / 404 in 19ms
+ GET / 404 in 24ms
+ GET / 404 in 14ms
+ GET / 404 in 15ms
+ GET / 404 in 19ms
+ GET / 404 in 12ms
+ GET / 404 in 31ms
+ GET / 404 in 13ms
+ GET / 200 in 198ms
+ GET / 200 in 67ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 56ms
+ ○ Compiling /bridal ...
+ ✓ Compiled /products in 6.5s (3558 modules)
+ ○ Compiling /loyalty ...
+ ✓ Compiled /loyalty in 4.3s (3572 modules)
+ GET /_next/static/chunks/app-pages-internals.js 500 in 4436ms

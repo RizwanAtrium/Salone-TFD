@@ -1,0 +1,80 @@
+
+> lumiere-luxury-salon@1.0.0 dev
+> next dev --port 3000
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+
+ ✓ Starting...
+ ✓ Ready in 3.8s
+ ○ Compiling / ...
+ ✓ Compiled / in 8s (1457 modules)
+ GET / 200 in 8625ms
+ GET /_next/static/webpack/18c88e2b3346aaa5.webpack.hot-update.json 404 in 8872ms
+ GET / 200 in 104ms
+ GET / 200 in 80ms
+ ○ Compiling /services ...
+ ✓ Compiled /services in 3.7s (1607 modules)
+ GET /services 200 in 4154ms
+ ○ Compiling /booking ...
+ ✓ Compiled /booking in 10.7s (3274 modules)
+ GET /booking 200 in 11069ms
+ ○ Compiling /blog ...
+ ✓ Compiled /blog in 5s (3281 modules)
+ GET /blog 200 in 6982ms
+ ○ Compiling /gallery ...
+ ✓ Compiled /gallery in 2.5s (3290 modules)
+ GET / 200 in 910ms
+ GET /services 200 in 365ms
+ GET / 200 in 138ms
+ ✓ Compiled in 8.2s (2463 modules)
+ GET / 200 in 3069ms
+ GET / 200 in 100ms
+ GET /services 200 in 164ms
+ ○ Compiling /team ...
+ ✓ Compiled /team in 1470ms (2462 modules)
+ GET /team 200 in 2098ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 1078ms (2465 modules)
+ GET /gallery 404 in 1622ms
+ ○ Compiling /bridal ...
+ ✓ Compiled /bridal in 1510ms (2472 modules)
+ GET /bridal 200 in 1916ms
+ ○ Compiling /products ...
+ ✓ Compiled /products in 1722ms (2485 modules)
+ GET /products 200 in 2085ms
+ ○ Compiling /loyalty ...
+ ✓ Compiled /loyalty in 1728ms (2492 modules)
+ GET /loyalty 200 in 2072ms
+ ○ Compiling /gift-cards ...
+ ✓ Compiled /gift-cards in 1830ms (2503 modules)
+ GET /gift-cards 200 in 2135ms
+ ○ Compiling /blog ...
+ ✓ Compiled /blog in 1292ms (873 modules)
+ GET /blog 200 in 1931ms
+ ○ Compiling /booking ...
+ ✓ Compiled /booking in 2.3s (1706 modules)
+ GET /booking 200 in 2886ms
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 10.4s (3568 modules)
+ GET /_next/static/chunks/app/services/page.js 404 in 674ms
+ GET /services 200 in 1159ms
+ GET /_next/static/css/app/layout.css?v=1777306262897 404 in 174ms
+ GET /_next/static/chunks/main-app.js?v=1777306262897 404 in 674ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 661ms
+ GET /_next/static/chunks/app/services/page.js 404 in 653ms
+ GET /_next/static/chunks/app/layout.js 404 in 659ms
+ GET /_next/static/chunks/app/page.js 404 in 648ms
+ GET /services 200 in 89ms
+ GET /_next/static/css/app/layout.css?v=1777306266697 404 in 75ms
+ GET /_next/static/chunks/app/services/page.js 404 in 228ms
+ GET /_next/static/chunks/main-app.js?v=1777306266697 404 in 237ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 234ms
+ GET /_next/static/chunks/app/layout.js 404 in 226ms
+ GET /_next/static/chunks/app/page.js 404 in 214ms
+ GET / 200 in 141ms
+ GET /_next/static/css/app/layout.css?v=1777306268996 404 in 82ms
+ GET /_next/static/chunks/main-app.js?v=1777306268996 404 in 213ms
+ GET /_next/static/chunks/app/page.js 404 in 211ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 218ms
+ GET /_next/static/chunks/app/layout.js 404 in 218ms

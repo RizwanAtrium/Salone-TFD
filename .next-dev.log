@@ -1,0 +1,13 @@
+
+> lumiere-luxury-salon@1.0.0 dev
+> next dev --port 3000
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+
+ ✓ Starting...
+ ✓ Ready in 3.1s
+ ○ Compiling / ...
+ HEAD / 500 in 21272ms
+ GET / 500 in 28357ms
+ GET / 500 in 159ms
